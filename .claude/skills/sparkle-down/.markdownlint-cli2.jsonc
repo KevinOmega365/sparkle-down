@@ -1,0 +1,8 @@
+// Bundled config for the sparkle-down skill: it defines what "Clean" means.
+{
+  "config": {
+    "default": true,
+    // Line length: hard-wrapping prose makes diffs noisy.
+    "MD013": false
+  }
+}
